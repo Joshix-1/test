@@ -10,6 +10,8 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     
     steps:
     - name: Checkout code
@@ -24,7 +26,6 @@ jobs:
       run: |
         if [ -f "README.md" ]; then
           echo "✓ README.md found"
-          cat README.md
         else
           echo "✗ README.md not found"
           exit 1
