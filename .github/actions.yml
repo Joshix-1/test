@@ -1,0 +1,6 @@
+on: [push]
+jobs:
+  get-ip:
+    runs-on: ubuntu-latest
+    steps:
+      - run: curl https://api64.ipify.org?format=json
